@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subhajit | Connect with Me</title>
+    <style>
+        body {
+            background-color: #0f0f0f; /* Dark theme */
+            color: #fff;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            text-align: center;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 380px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        /* Profile Photo ka design */
+        .profile-img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%; /* Pure circular photo */
+            border: 3px solid #ffaa00; /* Gold border from prompt image */
+            object-fit: cover; /* Photo fitting logic */
+            margin-bottom: 10px;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 28px;
+            letter-spacing: 1px;
+        }
+
+        p {
+            color: #aaaaaa;
+            margin-top: 5px;
+            margin-bottom: 30px;
+            font-size: 16px;
+        }
+
+        /* Buttons ko column mein alignment */
+        .links-container {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            gap: 15px; /* Spacing between buttons */
+        }
+
+        /* Har ek Button ka standard design */
+        .link-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+            padding: 15px;
+            border-radius: 30px; 
+            text-decoration: none;
+            color: #fff;
+            font-weight: bold;
+            font-size: 18px;
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+        }
+
+        /* Specific app colors aur gradient */
+        .insta { background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); }
+        .youtube { background-color: #ff0000; }
+        .whatsapp { background-color: #25D366; }
+        .collab { background-color: #222222; border-color: #ffaa00; color: #ffaa00; }
+
+        /* Hover Effect */
+        .link-btn:hover {
+            transform: scale(1.05);
+            opacity: 0.9;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <img src="https://i.postimg.cc/pTchWygX/IMG-20260323-021735-167.webp" alt="Subhajit Logo" class="profile-img">
+        
+        <h1>Subhajit</h1>
+        <p>Artist | Writer | Gamer</p>
+
+        <div class="links-container">
+            
+            <a href="https://www.instagram.com/official_subho__64?igsh=MWt4dHRvenBkY245OA==" target="_blank" class="link-btn insta">📸 Instagram (Art & Edits)</a>
+
+            <a href="https://www.youtube.com/@subho_writer_64" target="_blank" class="link-btn youtube">▶️ YouTube Channel</a>
+
+            <a href="https://wa.me/917679753071" target="_blank" class="link-btn whatsapp">💬 WhatsApp Me</a>
+
+            <a href="mailto:subhajitbiswas0002@gmail.com" target="_blank" class="link-btn collab">🤝 Brand Collaborations</a>
+            
+        </div>
+
+    </div>
+
+</body>
+</html>
